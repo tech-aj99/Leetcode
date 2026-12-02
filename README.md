@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tech-aj99/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/tech-aj99/Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tech-aj99/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tech-aj99/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/tech-aj99/Leetcode/tree/master/0031-next-permutation) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/tech-aj99/Leetcode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/tech-aj99/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/tech-aj99/Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tech-aj99/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tech-aj99/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/tech-aj99/Leetcode/tree/master/0031-next-permutation) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/tech-aj99/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/tech-aj99/Leetcode/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/tech-aj99/Leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/tech-aj99/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/tech-aj99/Leetcode/tree/master/0075-sort-colors) |
