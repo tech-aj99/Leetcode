@@ -1,17 +1,12 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        map<int, int> mp;
-        
-        for(int i : nums){
-            mp[i]++;
-        }
-
-        int index = 0;
-        for(auto it : mp){
-            for(int j=0;j<it.second;j++){
-                nums[index] = it.first;
-                index++;
+        int n = nums.size();
+        for(int i =0;i<n;i++){
+            for(int j=i+1;j<n;j++){
+                if(nums[i] > nums[j]){
+                    swap(nums[i], nums[j]);
+                }
             }
         }
     }
