@@ -4,27 +4,30 @@ public:
         int m = s1.size();
         int n = s2.size();
 
-        if(m > n) return false;
-        
-        vector<int> freq1(26, 0);
-        vector<int> freq2(26, 0);
+        unordered_map<char, int> mp1, mp2;
 
-        // frequency of s1
         for(char ch : s1){
-            freq1[ch - 'a']++;
+            mp1[ch]++;
         }
-        int left = 0;
 
-        for(int right=0; right < n; right++){
-            freq2[s2[right] - 'a']++; // add current character
+        int i = 0;
+        
+        for(int j=0;j<n;j++){
+            mp2[s2[j]]++;
 
-            // shrink if window size > m
-            if(right - left + 1 > m){
-                freq2[s2[left] - 'a']--;
-                left++;
+            if(j - i + 1 > m){
+                mp2[s2[i]]--;
+
+                if(mp2[s2[i]] == 0){
+                    mp2.erase(s2[i]);
+                }
+                i++;
             }
-            if(freq1 == freq2){
-                return true;
+
+            if(j-i+1 == m){
+                if(mp1 == mp2){
+                    return true;
+                }
             }
         }
         return false;
