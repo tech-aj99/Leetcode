@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/tech-aj99/Leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/tech-aj99/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/tech-aj99/Leetcode/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/tech-aj99/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/tech-aj99/Leetcode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/tech-aj99/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/tech-aj99/Leetcode/tree/master/0075-sort-colors) |
@@ -585,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/tech-aj99/Leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/tech-aj99/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/tech-aj99/Leetcode/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/tech-aj99/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/tech-aj99/Leetcode/tree/master/0055-jump-game) |
 | [0085-maximal-rectangle](https://github.com/tech-aj99/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/tech-aj99/Leetcode/tree/master/0115-distinct-subsequences) |
@@ -744,6 +746,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/tech-aj99/Leetcode/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/tech-aj99/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/tech-aj99/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/tech-aj99/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
