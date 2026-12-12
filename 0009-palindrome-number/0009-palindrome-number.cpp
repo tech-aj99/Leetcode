@@ -1,24 +1,16 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        string str = to_string(x);
-        int n = str.size();
+        if(x < 0) return false;
 
-        int left = 0;
-        int right = n - 1;
+        int temp = x;
+        long long rev = 0;
 
-        if(str[0] == '-'){
-            return false;
+        while(x > 0){
+            int digit = x % 10;
+            rev = rev * 10 + digit;
+            x = x / 10;
         }
-
-        while(left <= right){
-            if(str[left] != str[right]){
-                return false;
-            }
-            left++;
-            right--;
-        }
-        return true;
+        return rev == temp;
     }
-    
 };
