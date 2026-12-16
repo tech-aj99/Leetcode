@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/tech-aj99/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/tech-aj99/Leetcode/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/tech-aj99/Leetcode/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/tech-aj99/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/tech-aj99/Leetcode/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/tech-aj99/Leetcode/tree/master/0060-permutation-sequence) |
 | [0168-excel-sheet-column-title](https://github.com/tech-aj99/Leetcode/tree/master/0168-excel-sheet-column-title) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/tech-aj99/Leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/tech-aj99/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/tech-aj99/Leetcode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/tech-aj99/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/tech-aj99/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/tech-aj99/Leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/tech-aj99/Leetcode/tree/master/0053-maximum-subarray) |
@@ -658,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/tech-aj99/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/tech-aj99/Leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/tech-aj99/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/tech-aj99/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/tech-aj99/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0079-word-search](https://github.com/tech-aj99/Leetcode/tree/master/0079-word-search) |
