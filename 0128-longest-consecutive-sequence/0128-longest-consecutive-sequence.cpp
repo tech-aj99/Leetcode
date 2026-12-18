@@ -11,14 +11,12 @@ public:
             st.insert(nums[i]);
         }
 
-        for(auto it : st){
-            if(st.find(it - 1) == st.end()){
+        for(int num : st){
+            if(st.find(num - 1) == st.end()){
                 int count = 1;
-                int num = it;
 
-                while(st.find(num+1) != st.end()){
+                while(st.find(num+count) != st.end()){
                     count++;
-                    num++;
                 }
                 longest = max(longest, count);
             }
