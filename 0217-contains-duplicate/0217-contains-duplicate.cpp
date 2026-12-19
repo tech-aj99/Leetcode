@@ -1,14 +1,18 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        unordered_set<int> st;
+        int n = nums.size();
+        unordered_map<int, int> mp;
 
-for(int x:nums){
-    if(st.count(x))
-        return true;
+        for(int i=0;i<n;i++){
+            mp[nums[i]]++;
+        }
 
-    st.insert(x);
-}
+        for(auto it : mp){
+            if(it.second > 1){
+                return true;
+            }
+        }
         return false;
     }
 };
